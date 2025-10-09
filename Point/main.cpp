@@ -23,11 +23,11 @@ int main()
 
 	if (a > b)
 	{
-		cout << "a>b\n";
+		cout << "a > b\n";
 	}
 	else if (a < b)
 	{
-		cout << "a<b\n";
+		cout << "a < b\n";
 	}
 	else if (a >= b)
 	{
