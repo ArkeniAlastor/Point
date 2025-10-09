@@ -17,5 +17,7 @@ public:// интерфейс класса, прототипы методов
 	Point operator-(Point& b);
 	Point operator*(Point& b);
 	Point operator/(Point& b);
+
+	Point operator+(int a);
 };
 

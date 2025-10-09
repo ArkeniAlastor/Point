@@ -6,7 +6,7 @@ int main()
 {
 	Point a(1, 2), b(3, 4);
 
-	Point d = a + b;
+	Point d = a + 10;
 	d.Print();
 	//Point d1 = a.operator+(b);
 	//Point d = a.Sum(b);

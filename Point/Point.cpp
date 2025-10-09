@@ -63,4 +63,9 @@ Point Point::operator/(Point& b)
 	return res;
 }
 
+Point Point::operator+(int a)
+{
+	return Point(x+a,y+a);
+}
+
 int Point::count = 0; // начальная инициализация статик поля
