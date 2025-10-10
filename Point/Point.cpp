@@ -31,7 +31,7 @@ void Point::Print()
 	cout << "X: " << x << "\tY: " << y << endl;
 }
 
-Point Point::operator+(Point& b) // obj.Sum(obj2);
+/*Point Point::operator+(Point& b) // obj.Sum(obj2);
 {
 	Point res;
 	res.x = this->x + b.x;
@@ -120,6 +120,14 @@ bool Point::operator!=(Point& b)
 		return true;
 	}
 	return false;
-}
+}*/
 
+Point& Point::operator++()
+{
+	x += 10;
+	y += 10;
+	return *this;
+}
 int Point::count = 0; // начальная инициализация статик поля
+
+

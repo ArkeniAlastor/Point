@@ -6,7 +6,7 @@ int main()
 {
 	Point a(1, 2), b(3, 4);
 
-	Point d = a + 10;
+	/*Point d = a + 10;
 	d.Print();
 	//Point d1 = a.operator+(b);
 	//Point d = a.Sum(b);
@@ -44,5 +44,15 @@ int main()
 	else if (a != b)
 	{
 		cout << "a!=b\n";
-	}
+	}*/
+
+	//new 
+
+	Point c = ++a;
+	c.Print;
+	a.Print;
+
+
+
+
 }
