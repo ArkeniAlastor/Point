@@ -4,13 +4,16 @@ using namespace std;
 
 int main()
 {
-	Point a(1, 2), b(3, 4);
+	Point a(10, 5), b(1, 5);
 
-	/*Point d = a + 10;
+
+	Point d = a + 10;
 	d.Print();
 	//Point d1 = a.operator+(b);
 	//Point d = a.Sum(b);
 	//d1.Print();
+
+	//new 1
 
 	Point d1 = a - b;
 	d1.Print();
@@ -20,6 +23,8 @@ int main()
 
 	Point d3 = a / b;
 	d3.Print();
+
+	//new2
 
 	if (a > b)
 	{
@@ -44,15 +49,17 @@ int main()
 	else if (a != b)
 	{
 		cout << "a!=b\n";
-	}*/
+	}
 
-	//new 
+	//new 3
 
-	Point c = ++a;
-	c.Print;
-	a.Print;
+	Point e = ++a;
+	e.Print();
+	a.Print();
 
-
+	Point c = --a;
+	c.Print();
+	a.Print();
 
 
 }
