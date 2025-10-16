@@ -2,18 +2,41 @@
 #include "Point.h"
 using namespace std;
 
+//new4
+Point operator+ (int a, Point& b)
+{
+	Point res(a + b.GetX(), a + b.GetY());
+
+	return res;
+}
+
+Point operator -- (Point & b)
+{
+	b.SetX(b.GetX() - 2);
+	b.SetY(b.GetY() - 2);
+	return b;
+}
+
+Point operator -- (Point& b, int)
+{
+	Point temp(b.GetX(),b.GetY())
+	b.SetX(b.GetX() - 2);
+	b.SetY(b.GetY() - 2);
+	return temp;
+}
+
 int main()
 {
+	//new4
 	Point a(10, 5), b(1, 5);
 
-
+	//new 1
 	Point d = a + 10;
 	d.Print();
 	//Point d1 = a.operator+(b);
 	//Point d = a.Sum(b);
 	//d1.Print();
 
-	//new 1
 
 	Point d1 = a - b;
 	d1.Print();
@@ -61,5 +84,11 @@ int main()
 	c.Print();
 	a.Print();
 
+	a.Print();
 
+	Point d = 10 + a;
+	d.Print;
+	--d;
+	d--;
+	d.Print()
 }

@@ -31,6 +31,7 @@ void Point::Print()
 	cout << "X: " << x << "\tY: " << y << endl;
 }
 
+//new
 Point Point::operator+(Point& b) // obj.Sum(obj2);
 {
 	Point res;
@@ -68,6 +69,7 @@ Point Point::operator+(int a)
 	return Point(x+a,y+a);
 }
 
+//new2
 bool Point::operator>(Point& b)
 {
 	if (x > b.x && y > b.y)
@@ -122,6 +124,7 @@ bool Point::operator!=(Point& b)
 	return false;
 }
 
+//new3
 Point& Point::operator++()
 {
 	x += 2;

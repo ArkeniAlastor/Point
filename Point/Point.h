@@ -13,13 +13,14 @@ public:// интерфейс класса, прототипы методов
 
 	static int count; // создаем статическое поле
 
+	//new 
 	Point operator+(Point& b);
 	Point operator-(Point& b);
 	Point operator*(Point& b);
 	Point operator/(Point& b);
-
 	Point operator+(int a);
 
+	//new2
 	bool operator>(Point& b);
 	bool operator<(Point& b);
 	bool operator>=(Point& b);
@@ -27,8 +28,27 @@ public:// интерфейс класса, прототипы методов
 	bool operator==(Point& b);
 	bool operator!=(Point& b);
 
+	//new3
 	Point& operator++ ();
 	Point& operator-- ();
+
+	//new4
+	void SetX(int a)
+	{
+		x = a;
+	}
+	void SetY(int a)
+	{
+		y = a;
+	}
+	int GetX()
+	{
+		return x;
+	}
+	int GetY()
+	{
+		return y;
+	}
 
 };
 
